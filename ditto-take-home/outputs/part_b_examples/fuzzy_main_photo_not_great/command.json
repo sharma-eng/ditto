@@ -1,0 +1,12 @@
+{
+  "command": {
+    "action": "swap_image",
+    "target_position": 4,
+    "new_image_index": 3,
+    "new_background": null,
+    "new_layout": null,
+    "remove_weakest": null,
+    "reason": "User wants to replace the hero (main) photo with the best available option",
+    "clarification_question": null
+  }
+}

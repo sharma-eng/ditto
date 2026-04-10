@@ -1,0 +1,12 @@
+{
+  "command": {
+    "action": "change_background",
+    "target_position": null,
+    "new_image_index": null,
+    "new_background": "Green Apple Fresh",
+    "new_layout": null,
+    "remove_weakest": null,
+    "reason": "User asked for a brighter background; Green Apple Fresh is a light and fresh option.",
+    "clarification_question": null
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "user": "user_01",
+  "selected_images": [
+    {
+      "index": 0,
+      "role": "lifestyle",
+      "position": 1
+    },
+    {
+      "index": 1,
+      "role": "body",
+      "position": 2
+    },
+    {
+      "index": 1,
+      "role": "hero",
+      "position": 3
+    }
+  ],
+  "rejected_images": [
+    {
+      "index": 3,
+      "reason": "Lower quality and redundant group shot in a dark environment; Image 5 is a stronger group photo."
+    },
+    {
+      "index": 4,
+      "reason": "Lower quality and redundant group shot in a dark environment; Image 5 is a stronger group photo."
+    }
+  ],
+  "background": "Dark Neon",
+  "layout": "3-image",
+  "photo_filenames": [
+    "Maddie-1.jpeg",
+    "Maddie-2.jpeg",
+    "Maddie-3.jpeg",
+    "Maddie-4.jpeg",
+    "Maddie-5.jpeg",
+    "Maddie-6.jpeg"
+  ],
+  "image_analysis": [
+    {
+      "index": 0,
+      "subjects": "single person",
+      "framing": "close-up",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "face only",
+      "scene": "casual indoor selfie",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm",
+      "environment": "home"
+    },
+    {
+      "index": 1,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "partial",
+      "body_visibility": "showcases figure/outfit",
+      "scene": "outdoor pose, urban backdrop",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "pink, warm",
+      "environment": "urban"
+    },
+    {
+      "index": 2,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "showcases upper body/outfit",
+      "scene": "mirror selfie, casual indoor",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "cool, neutral",
+      "environment": "home"
+    },
+    {
+      "index": 3,
+      "subjects": "multiple people",
+      "framing": "full-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "full figures, outfits",
+      "scene": "group social event, nighttime",
+      "quality": "fair (dark lighting, slightly underexposed)",
+      "lighting_condition": "nighttime",
+      "dominant_colors": "dark, neutral",
+      "environment": "party-event"
+    },
+    {
+      "index": 4,
+      "subjects": "multiple people",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper body, casual outfit",
+      "scene": "group social event, bar/club",
+      "quality": "fair (dark lighting, some blur)",
+      "lighting_condition": "nighttime",
+      "dominant_colors": "dark, cool",
+      "environment": "bar-nightlife"
+    },
+    {
+      "index": 5,
+      "subjects": "multiple people",
+      "framing": "upper-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper body, outfit",
+      "scene": "group social event, bar/restaurant",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "warm, dark",
+      "environment": "bar-nightlife"
+    }
+  ]
+}

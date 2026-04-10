@@ -1,0 +1,12 @@
+{
+  "command": {
+    "action": "remove_image",
+    "target_position": 4,
+    "new_image_index": null,
+    "new_background": null,
+    "new_layout": null,
+    "remove_weakest": null,
+    "reason": "User wants to remove the bottom-left (hero) image",
+    "clarification_question": null
+  }
+}

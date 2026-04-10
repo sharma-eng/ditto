@@ -1,0 +1,6 @@
+{
+  "action": "swap_image",
+  "target_position": 2,
+  "new_image_index": 4,
+  "reason": "User requested replacing the bottom-left photo with photo 5"
+}

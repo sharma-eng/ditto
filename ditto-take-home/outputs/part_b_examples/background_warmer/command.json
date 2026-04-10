@@ -1,0 +1,13 @@
+{
+  "command": {
+    "action": "clarify",
+    "target_position": null,
+    "new_image_index": null,
+    "new_background": null,
+    "new_layout": null,
+    "remove_weakest": null,
+    "reason": "",
+    "clarification_question": "The current background, \"Sunset Glow,\" is already the warmest option available. Would you like to try a different background, or did you have something else in mind?"
+  },
+  "apply_error": "The current background, \"Sunset Glow,\" is already the warmest option available. Would you like to try a different background, or did you have something else in mind?"
+}

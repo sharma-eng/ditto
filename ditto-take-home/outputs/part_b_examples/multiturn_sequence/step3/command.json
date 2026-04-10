@@ -1,0 +1,12 @@
+{
+  "command": {
+    "action": "change_background",
+    "target_position": null,
+    "new_image_index": null,
+    "new_background": "Dark Neon",
+    "new_layout": null,
+    "remove_weakest": null,
+    "reason": "User asked for a darker background",
+    "clarification_question": null
+  }
+}

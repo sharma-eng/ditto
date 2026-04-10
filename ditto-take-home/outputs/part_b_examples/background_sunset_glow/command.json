@@ -1,0 +1,12 @@
+{
+  "command": {
+    "action": "change_background",
+    "target_position": null,
+    "new_image_index": null,
+    "new_background": "Sunset Glow",
+    "new_layout": null,
+    "remove_weakest": null,
+    "reason": "User requested to change background to Sunset Glow",
+    "clarification_question": null
+  }
+}

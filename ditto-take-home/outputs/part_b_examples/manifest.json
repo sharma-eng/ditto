@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "swap_use_photo3_bottom",
+    "ok": true,
+    "action": "swap_image",
+    "error": null
+  },
+  {
+    "slug": "swap_replace_hero",
+    "ok": true,
+    "action": "swap_image",
+    "error": null
+  },
+  {
+    "slug": "remove_group_photo",
+    "ok": true,
+    "action": "remove_image",
+    "error": null
+  },
+  {
+    "slug": "remove_bottom_left",
+    "ok": true,
+    "action": "remove_image",
+    "error": null
+  },
+  {
+    "slug": "background_sunset_glow",
+    "ok": true,
+    "action": "change_background",
+    "error": null
+  },
+  {
+    "slug": "background_warmer",
+    "ok": false,
+    "action": "clarify",
+    "error": "The current background, \"Sunset Glow,\" is already the warmest option available. Would you like to try a different background, or did you have something else in mind?"
+  },
+  {
+    "slug": "layout_bigger_main",
+    "ok": true,
+    "action": "adjust_layout",
+    "error": null
+  },
+  {
+    "slug": "layout_3_photo",
+    "ok": true,
+    "action": "adjust_layout",
+    "error": null
+  },
+  {
+    "slug": "fuzzy_brighter_background",
+    "ok": true,
+    "action": "change_background",
+    "error": null
+  },
+  {
+    "slug": "fuzzy_main_photo_not_great",
+    "ok": true,
+    "action": "swap_image",
+    "error": null
+  },
+  {
+    "slug": "fuzzy_too_many_photos",
+    "ok": true,
+    "action": "remove_image",
+    "error": null
+  },
+  {
+    "slug": "fuzzy_something_more_chill",
+    "ok": true,
+    "action": "change_background",
+    "error": null
+  },
+  {
+    "slug": "multiturn/step1",
+    "ok": true,
+    "action": "remove_image",
+    "error": null
+  },
+  {
+    "slug": "multiturn/step2",
+    "ok": true,
+    "action": "swap_image",
+    "error": null
+  },
+  {
+    "slug": "multiturn/step3",
+    "ok": true,
+    "action": "change_background",
+    "error": null
+  }
+]

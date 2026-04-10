@@ -1,0 +1,12 @@
+{
+  "command": {
+    "action": "remove_image",
+    "target_position": null,
+    "new_image_index": null,
+    "new_background": null,
+    "new_layout": null,
+    "remove_weakest": true,
+    "reason": "User said too many photos \u2014 dropping the least impactful image",
+    "clarification_question": null
+  }
+}

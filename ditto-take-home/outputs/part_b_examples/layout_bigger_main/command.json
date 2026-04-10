@@ -1,0 +1,12 @@
+{
+  "command": {
+    "action": "adjust_layout",
+    "target_position": null,
+    "new_image_index": null,
+    "new_background": null,
+    "new_layout": "3-image",
+    "remove_weakest": null,
+    "reason": "User wants to make the main photo bigger, which means reducing the number of photos on the poster to give the hero more space.",
+    "clarification_question": null
+  }
+}

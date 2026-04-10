@@ -1,0 +1,5 @@
+{
+  "action": "remove_image",
+  "target_position": 1,
+  "reason": "User wants to remove the group photo"
+}
