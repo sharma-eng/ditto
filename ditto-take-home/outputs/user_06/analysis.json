@@ -1,0 +1,97 @@
+{
+  "user": "user_06",
+  "selected_images": [
+    {
+      "index": 2,
+      "role": "lifestyle",
+      "position": 1
+    },
+    {
+      "index": 4,
+      "role": "lifestyle",
+      "position": 2
+    },
+    {
+      "index": 0,
+      "role": "hero",
+      "position": 3
+    }
+  ],
+  "rejected_images": [
+    {
+      "index": 1,
+      "reason": "Image is blurry, dark, and low resolution, making the subject unclear."
+    }
+  ],
+  "background": "Sunset Glow",
+  "layout": "3-image",
+  "photo_filenames": [
+    "Jonathan-1.jpeg",
+    "Jonathan-2.jpeg",
+    "Jonathan-3.jpeg",
+    "Jonathan-4.jpeg",
+    "Jonathan-5.jpeg"
+  ],
+  "image_analysis": [
+    {
+      "index": 0,
+      "subjects": "single person",
+      "framing": "close-up",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper chest visible, not showcasing physique",
+      "scene": "casual outdoor portrait",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm",
+      "environment": "outdoors-nature"
+    },
+    {
+      "index": 1,
+      "subjects": "single person",
+      "framing": "upper-body",
+      "face_clarity": "partial",
+      "body_visibility": "upper body visible, not showcasing physique",
+      "scene": "indoor casual",
+      "quality": "poor (blurry, dark, low resolution)",
+      "lighting_condition": "indoor",
+      "dominant_colors": "dark",
+      "environment": "home"
+    },
+    {
+      "index": 2,
+      "subjects": "single person",
+      "framing": "upper-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper body visible, not showcasing physique",
+      "scene": "indoor event/venue",
+      "quality": "fair (decent lighting on face, but background is busy and grainy)",
+      "lighting_condition": "indoor",
+      "dominant_colors": "neutral",
+      "environment": "other"
+    },
+    {
+      "index": 3,
+      "subjects": "single person",
+      "framing": "close-up",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper chest visible, not showcasing physique",
+      "scene": "casual outdoor portrait",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm",
+      "environment": "outdoors-nature"
+    },
+    {
+      "index": 4,
+      "subjects": "single person",
+      "framing": "upper-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper body visible, not showcasing physique",
+      "scene": "outdoor casual",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "bright green",
+      "environment": "urban"
+    }
+  ]
+}

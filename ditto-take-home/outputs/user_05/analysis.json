@@ -1,0 +1,114 @@
+{
+  "user": "user_05",
+  "selected_images": [
+    {
+      "index": 2,
+      "role": "lifestyle",
+      "position": 1
+    },
+    {
+      "index": 5,
+      "role": "group",
+      "position": 2
+    },
+    {
+      "index": 0,
+      "role": "hero",
+      "position": 3
+    }
+  ],
+  "rejected_images": [
+    {
+      "index": 1,
+      "reason": "Face completely hidden by a sticker; meme-like content."
+    },
+    {
+      "index": 3,
+      "reason": "Predominantly dark due to black bars; face not visible; image 0 is a stronger physique shot with a visible face."
+    }
+  ],
+  "background": "Forest Green",
+  "layout": "3-image",
+  "photo_filenames": [
+    "Andrew Chung-1.jpeg",
+    "Andrew Chung-2.jpeg",
+    "Andrew Chung-3.jpeg",
+    "Andrew Chung-4.jpeg",
+    "Andrew Chung-5.jpeg",
+    "Andrew Chung-6.jpeg"
+  ],
+  "image_analysis": [
+    {
+      "index": 0,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "showcases physique/figure (flexing arm)",
+      "scene": "gym, mirror selfie, showing physique",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "dark, neutral",
+      "environment": "gym"
+    },
+    {
+      "index": 1,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "none",
+      "body_visibility": "not showcasing physique",
+      "scene": "casual, meme-like",
+      "quality": "good, but face covered by sticker",
+      "lighting_condition": "indoor",
+      "dominant_colors": "pink, neutral",
+      "environment": "other"
+    },
+    {
+      "index": 2,
+      "subjects": "single person, dog",
+      "framing": "upper-body",
+      "face_clarity": "partial",
+      "body_visibility": "not showcasing physique",
+      "scene": "interacting with a pet, casual",
+      "quality": "good lighting, sharp, decent composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "cool, neutral",
+      "environment": "other"
+    },
+    {
+      "index": 3,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "none",
+      "body_visibility": "showcases physique/figure (back muscles)",
+      "scene": "home, mirror selfie, showing physique",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "neutral, dark",
+      "environment": "home"
+    },
+    {
+      "index": 4,
+      "subjects": "multiple people",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "not showcasing physique",
+      "scene": "group, social gathering",
+      "quality": "good lighting (flash), sharp, decent composition",
+      "lighting_condition": "flash photography",
+      "dominant_colors": "dark, neutral, orange",
+      "environment": "home"
+    },
+    {
+      "index": 5,
+      "subjects": "multiple people",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "not showcasing physique",
+      "scene": "outdoor social gathering, park",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "green, cool",
+      "environment": "outdoors-nature"
+    }
+  ]
+}

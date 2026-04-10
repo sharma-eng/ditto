@@ -1,0 +1,170 @@
+{
+  "user": "user_08",
+  "selected_images": [
+    {
+      "index": 0,
+      "role": "group",
+      "position": 1
+    },
+    {
+      "index": 7,
+      "role": "lifestyle",
+      "position": 2
+    },
+    {
+      "index": 8,
+      "role": "body",
+      "position": 3
+    },
+    {
+      "index": 5,
+      "role": "hero",
+      "position": 4
+    }
+  ],
+  "rejected_images": [
+    {
+      "index": 3,
+      "reason": "Image is predominantly dark and underexposed; subject is barely visible."
+    },
+    {
+      "index": 6,
+      "reason": "Redundant group shot; user's face is partially obscured by phone, and Image 0 is a stronger, clearer group photo in a distinct environment."
+    },
+    {
+      "index": 1,
+      "reason": "Sunglasses obscure the eyes, and other lifestyle/portrait options are stronger or offer more distinct context."
+    },
+    {
+      "index": 2,
+      "reason": "Good mirror selfie, but Image 8 provides a full-body mirror shot for physique, and Image 7 offers a more distinct lifestyle context."
+    },
+    {
+      "index": 4,
+      "reason": "Aggressive gesture and party scene make it less suitable for a general lifestyle shot compared to other available options."
+    }
+  ],
+  "background": "Sunset Glow",
+  "layout": "4-image",
+  "photo_filenames": [
+    "Alissica-1.jpeg",
+    "Alissica-2.jpeg",
+    "Alissica-3.jpeg",
+    "Alissica-4.jpeg",
+    "Alissica-5.jpeg",
+    "Alissica-6.jpeg",
+    "Alissica-7.jpeg",
+    "Alissica-8.jpeg",
+    "Alissica-9.jpeg"
+  ],
+  "image_analysis": [
+    {
+      "index": 0,
+      "subjects": "multiple people",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper body visible, not physique focused",
+      "scene": "outdoor amusement park/carnival",
+      "quality": "good lighting, good sharpness, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm",
+      "environment": "urban"
+    },
+    {
+      "index": 1,
+      "subjects": "single person",
+      "framing": "close-up",
+      "face_clarity": "partial (sunglasses)",
+      "body_visibility": "upper chest visible, not physique focused",
+      "scene": "outdoor selfie in a natural setting",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm",
+      "environment": "outdoors-nature"
+    },
+    {
+      "index": 2,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "midriff visible, not physique focused",
+      "scene": "mirror selfie indoors",
+      "quality": "decent lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "neutral",
+      "environment": "home"
+    },
+    {
+      "index": 3,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "distant",
+      "body_visibility": "full figure visible",
+      "scene": "outdoor at night with city skyline",
+      "quality": "poor lighting, underexposed, blurry",
+      "lighting_condition": "nighttime",
+      "dominant_colors": "dark",
+      "environment": "urban"
+    },
+    {
+      "index": 4,
+      "subjects": "single person",
+      "framing": "upper-body",
+      "face_clarity": "partial (sunglasses, exaggerated expression)",
+      "body_visibility": "upper torso visible, not physique focused",
+      "scene": "party/club event",
+      "quality": "flash photography, sharp, aggressive composition",
+      "lighting_condition": "flash photography",
+      "dominant_colors": "dark",
+      "environment": "bar-nightlife"
+    },
+    {
+      "index": 5,
+      "subjects": "single person",
+      "framing": "close-up",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper body visible, not physique focused",
+      "scene": "urban/public transit setting",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm",
+      "environment": "urban"
+    },
+    {
+      "index": 6,
+      "subjects": "multiple people",
+      "framing": "half-body",
+      "face_clarity": "partial (user's face obscured by phone)",
+      "body_visibility": "upper body visible, not physique focused",
+      "scene": "mirror selfie in a public restroom",
+      "quality": "decent lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "cool",
+      "environment": "other"
+    },
+    {
+      "index": 7,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper torso visible, not physique focused",
+      "scene": "restaurant/cafe with food",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "warm",
+      "environment": "other"
+    },
+    {
+      "index": 8,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "full figure visible, athletic wear",
+      "scene": "mirror selfie in a gym/studio",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "neutral",
+      "environment": "gym"
+    }
+  ]
+}

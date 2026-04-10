@@ -1,0 +1,115 @@
+{
+  "user": "user_10",
+  "selected_images": [
+    {
+      "index": 1,
+      "role": "lifestyle",
+      "position": 1
+    },
+    {
+      "index": 5,
+      "role": "lifestyle",
+      "position": 2
+    },
+    {
+      "index": 0,
+      "role": "body",
+      "position": 3
+    },
+    {
+      "index": 4,
+      "role": "hero",
+      "position": 4
+    }
+  ],
+  "rejected_images": [
+    {
+      "index": 2,
+      "reason": "Image is a photo of multiple photo booth strips; a clearer, more direct close-up from a similar photo booth session is available (Image 3)."
+    }
+  ],
+  "background": "Sunset Glow",
+  "layout": "4-image",
+  "photo_filenames": [
+    "Anna-1.jpeg",
+    "Anna-2.jpeg",
+    "Anna-3.jpeg",
+    "Anna-4.jpeg",
+    "Anna-5.jpeg",
+    "Anna-6.jpeg"
+  ],
+  "image_analysis": [
+    {
+      "index": 0,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "showcases figure (wearing traditional dress)",
+      "scene": "cultural event/celebration (Lunar New Year)",
+      "quality": "good (lighting, sharpness, composition)",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm",
+      "environment": "outdoors-nature"
+    },
+    {
+      "index": 1,
+      "subjects": "single person",
+      "framing": "upper-body",
+      "face_clarity": "partial",
+      "body_visibility": "not applicable",
+      "scene": "social gathering/bar/restaurant",
+      "quality": "good (lighting, sharpness, composition)",
+      "lighting_condition": "indoor",
+      "dominant_colors": "dark",
+      "environment": "bar-nightlife"
+    },
+    {
+      "index": 2,
+      "subjects": "single person",
+      "framing": "close-up",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "not applicable",
+      "scene": "photo booth, celebrating birthday",
+      "quality": "good (for a photo booth print)",
+      "lighting_condition": "indoor",
+      "dominant_colors": "neutral",
+      "environment": "other"
+    },
+    {
+      "index": 3,
+      "subjects": "single person",
+      "framing": "close-up",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "not applicable",
+      "scene": "photo booth, celebrating birthday",
+      "quality": "good (for a photo booth print)",
+      "lighting_condition": "indoor",
+      "dominant_colors": "neutral",
+      "environment": "other"
+    },
+    {
+      "index": 4,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "showcases figure (winter outfit)",
+      "scene": "amusement park/travel",
+      "quality": "good (lighting, sharpness, composition)",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm",
+      "environment": "urban"
+    },
+    {
+      "index": 5,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "partial",
+      "body_visibility": "showcases figure (standing next to bike)",
+      "scene": "urban exploration/travel",
+      "quality": "good (lighting, sharpness, composition)",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm",
+      "environment": "urban"
+    }
+  ]
+}

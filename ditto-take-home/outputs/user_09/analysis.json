@@ -1,0 +1,97 @@
+{
+  "user": "user_09",
+  "selected_images": [
+    {
+      "index": 2,
+      "role": "group",
+      "position": 1
+    },
+    {
+      "index": 1,
+      "role": "lifestyle",
+      "position": 2
+    },
+    {
+      "index": 4,
+      "role": "body",
+      "position": 3
+    },
+    {
+      "index": 0,
+      "role": "hero",
+      "position": 4
+    }
+  ],
+  "rejected_images": [],
+  "background": "Sunset Glow",
+  "layout": "4-image",
+  "photo_filenames": [
+    "Dominic Mendoza-1.jpeg",
+    "Dominic Mendoza-2.jpeg",
+    "Dominic Mendoza-3.jpeg",
+    "Dominic Mendoza-4.jpeg",
+    "Dominic Mendoza-5.jpeg"
+  ],
+  "image_analysis": [
+    {
+      "index": 0,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "no, upper body only",
+      "scene": "cafe/social setting, holding a drink",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "warm, neutral",
+      "environment": "other"
+    },
+    {
+      "index": 1,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "no, sitting, not physique-focused",
+      "scene": "at home, holding a kitten",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "neutral, cool",
+      "environment": "home"
+    },
+    {
+      "index": 2,
+      "subjects": "multiple people",
+      "framing": "full-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "yes, full figure in suit",
+      "scene": "with a friend, dressed in suits",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "cool, neutral",
+      "environment": "other"
+    },
+    {
+      "index": 3,
+      "subjects": "multiple people",
+      "framing": "upper-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "no, upper body only",
+      "scene": "dinner party with friends",
+      "quality": "good lighting, sharp, busy composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "warm, dark",
+      "environment": "party-event"
+    },
+    {
+      "index": 4,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "yes, figure visible in outdoor gear",
+      "scene": "outdoors on a mountain/hillside",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "cool, green, warm",
+      "environment": "outdoors-nature"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "user": "user_04",
+  "selected_images": [
+    {
+      "index": 0,
+      "role": "hero",
+      "position": 1
+    }
+  ],
+  "rejected_images": [
+    {
+      "index": 1,
+      "reason": "Redundant with image 0 and 2; image 0 offers a more natural background for a hero shot. This image has a plain, edited background."
+    },
+    {
+      "index": 2,
+      "reason": "Redundant with image 0 and 1; image 0 offers a more natural background for a hero shot. This image has a plain, edited background."
+    },
+    {
+      "index": 3,
+      "reason": "Face is not clearly visible (eyes downcast/closed), composition is poor (subject cut off by foreground), and image quality is somewhat blurry."
+    },
+    {
+      "index": 4,
+      "reason": "Face is predominantly hidden by a mask, which is not ideal for a profile picture."
+    }
+  ],
+  "background": "Serene Blue",
+  "layout": "1-image",
+  "photo_filenames": [
+    "Prace-1.jpeg",
+    "Prace-2.jpeg",
+    "Prace-3.jpeg",
+    "Prace-4.jpeg",
+    "Prace-5.jpeg"
+  ],
+  "image_analysis": [
+    {
+      "index": 0,
+      "subjects": "single person",
+      "framing": "upper-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "shows upper torso in formal wear",
+      "scene": "formal portrait in a restaurant setting",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "warm",
+      "environment": "other"
+    },
+    {
+      "index": 1,
+      "subjects": "single person",
+      "framing": "upper-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "shows upper torso in formal wear",
+      "scene": "formal portrait with plain background",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "cool",
+      "environment": "other"
+    },
+    {
+      "index": 2,
+      "subjects": "single person",
+      "framing": "upper-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "shows upper torso in formal wear",
+      "scene": "formal portrait with plain background",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "neutral",
+      "environment": "other"
+    },
+    {
+      "index": 3,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "partial",
+      "body_visibility": "shows upper torso",
+      "scene": "casual setting with equipment",
+      "quality": "fair lighting, somewhat blurry, poor composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "cool",
+      "environment": "other"
+    },
+    {
+      "index": 4,
+      "subjects": "single person",
+      "framing": "close-up",
+      "face_clarity": "partial",
+      "body_visibility": "none",
+      "scene": "casual, wearing mask and hoodie",
+      "quality": "fair lighting, sharp, unusual angle",
+      "lighting_condition": "indoor",
+      "dominant_colors": "cool",
+      "environment": "other"
+    }
+  ]
+}

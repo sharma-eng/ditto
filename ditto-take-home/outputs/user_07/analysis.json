@@ -1,0 +1,119 @@
+{
+  "user": "user_07",
+  "selected_images": [
+    {
+      "index": 3,
+      "role": "lifestyle",
+      "position": 1
+    },
+    {
+      "index": 4,
+      "role": "lifestyle",
+      "position": 2
+    },
+    {
+      "index": 1,
+      "role": "body",
+      "position": 3
+    },
+    {
+      "index": 0,
+      "role": "hero",
+      "position": 4
+    }
+  ],
+  "rejected_images": [
+    {
+      "index": 2,
+      "reason": "Does not feature the user prominently; user's face is not visible; deprioritized 'no-person' shot."
+    },
+    {
+      "index": 5,
+      "reason": "Does not feature the user prominently; user's face is not visible; deprioritized 'no-person' shot."
+    }
+  ],
+  "background": "Sunset Glow",
+  "layout": "4-image",
+  "photo_filenames": [
+    "Mina-1.jpeg",
+    "Mina-2.jpeg",
+    "Mina-3.jpeg",
+    "Mina-4.jpeg",
+    "Mina-5.jpeg",
+    "Mina-6.jpeg"
+  ],
+  "image_analysis": [
+    {
+      "index": 0,
+      "subjects": "single person",
+      "framing": "upper-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper body visible, no specific physique showcase",
+      "scene": "selfie, casual indoor portrait",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "warm",
+      "environment": "home"
+    },
+    {
+      "index": 1,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "full figure visible, casual outfit",
+      "scene": "outdoor, casual, standing by a car",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "cool",
+      "environment": "urban"
+    },
+    {
+      "index": 2,
+      "subjects": "multiple people",
+      "framing": "wide shot",
+      "face_clarity": "none",
+      "body_visibility": "none",
+      "scene": "museum, art, artist drawing",
+      "quality": "good lighting, sharp, interesting composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "neutral",
+      "environment": "other"
+    },
+    {
+      "index": 3,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "none",
+      "body_visibility": "full figure visible, casual outfit",
+      "scene": "urban street, photography, lifestyle",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm",
+      "environment": "urban"
+    },
+    {
+      "index": 4,
+      "subjects": "single person",
+      "framing": "close-up",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper body, wearing racing gear",
+      "scene": "go-karting, hobby, activity",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "dark",
+      "environment": "other"
+    },
+    {
+      "index": 5,
+      "subjects": "no people",
+      "framing": "close-up",
+      "face_clarity": "none",
+      "body_visibility": "none",
+      "scene": "horse riding, beach, hobby",
+      "quality": "good lighting, sharp, interesting perspective",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm",
+      "environment": "beach"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "user": "user_03",
+  "selected_images": [
+    {
+      "index": 6,
+      "role": "lifestyle",
+      "position": 1
+    },
+    {
+      "index": 3,
+      "role": "lifestyle",
+      "position": 2
+    },
+    {
+      "index": 0,
+      "role": "body",
+      "position": 3
+    },
+    {
+      "index": 2,
+      "role": "hero",
+      "position": 4
+    }
+  ],
+  "rejected_images": [
+    {
+      "index": 1,
+      "reason": "Redundant with image 0; similar full-body urban travel shot, image 0 has more iconic landmark and better subject prominence."
+    },
+    {
+      "index": 4,
+      "reason": "Face is completely hidden (back of head), and other images offer better face clarity and distinct scenes."
+    },
+    {
+      "index": 5,
+      "reason": "Predominantly dark, poor lighting, strong blue tint, and blurry elements make for low technical quality."
+    }
+  ],
+  "background": "Forest Green",
+  "layout": "4-image",
+  "photo_filenames": [
+    "Thornton Hughes-1.jpeg",
+    "Thornton Hughes-2.jpeg",
+    "Thornton Hughes-3.jpeg",
+    "Thornton Hughes-4.jpeg",
+    "Thornton Hughes-5.jpeg",
+    "Thornton Hughes-6.jpeg",
+    "Thornton Hughes-7.jpeg"
+  ],
+  "image_analysis": [
+    {
+      "index": 0,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "full figure visible, standing pose",
+      "scene": "tourist/travel, urban landmark",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "cool",
+      "environment": "urban"
+    },
+    {
+      "index": 1,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "full figure visible, standing pose",
+      "scene": "tourist/travel, historic university campus",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "cool",
+      "environment": "urban"
+    },
+    {
+      "index": 2,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper body visible",
+      "scene": "travel/nature, scenic overlook",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "cool",
+      "environment": "outdoors-nature"
+    },
+    {
+      "index": 3,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper body visible, mirror selfie",
+      "scene": "mirror selfie, indoor, casual",
+      "quality": "good lighting, sharp, decent composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "neutral",
+      "environment": "home"
+    },
+    {
+      "index": 4,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "none",
+      "body_visibility": "full figure visible, back view",
+      "scene": "museum/exhibition, interest",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "dark",
+      "environment": "other"
+    },
+    {
+      "index": 5,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "full figure visible, standing pose",
+      "scene": "casual indoor, holding a toy/prop",
+      "quality": "poor lighting, blurry elements, average composition",
+      "lighting_condition": "flash photography",
+      "dominant_colors": "dark",
+      "environment": "home"
+    },
+    {
+      "index": 6,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "partial",
+      "body_visibility": "upper body and legs visible, sitting pose",
+      "scene": "home, with pet",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "warm",
+      "environment": "home"
+    }
+  ]
+}

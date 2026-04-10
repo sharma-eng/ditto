@@ -1,0 +1,136 @@
+{
+  "user": "user_02",
+  "selected_images": [
+    {
+      "index": 4,
+      "role": "lifestyle",
+      "position": 1
+    },
+    {
+      "index": 5,
+      "role": "group",
+      "position": 2
+    },
+    {
+      "index": 3,
+      "role": "body",
+      "position": 3
+    },
+    {
+      "index": 1,
+      "role": "hero",
+      "position": 4
+    }
+  ],
+  "rejected_images": [
+    {
+      "index": 2,
+      "reason": "Severely overexposed, blurry, and low quality."
+    },
+    {
+      "index": 0,
+      "reason": "Redundant with other stronger solo shots; less distinct than selected lifestyle/body shots."
+    },
+    {
+      "index": 6,
+      "reason": "Redundant group shot; Image 5 offers a more distinct environment and better lighting for a group photo."
+    }
+  ],
+  "background": "Sunset Glow",
+  "layout": "4-image",
+  "photo_filenames": [
+    "Elyas Doerr-1.jpeg",
+    "Elyas Doerr-2.jpeg",
+    "Elyas Doerr-3.jpeg",
+    "Elyas Doerr-4.jpeg",
+    "Elyas Doerr-5.jpeg",
+    "Elyas Doerr-6.jpeg",
+    "Elyas Doerr-7.jpeg"
+  ],
+  "image_analysis": [
+    {
+      "index": 0,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "casual pose, not showcasing physique",
+      "scene": "urban setting, subway station",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "dark, red",
+      "environment": "urban"
+    },
+    {
+      "index": 1,
+      "subjects": "single person",
+      "framing": "upper-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "not showcasing physique, seated",
+      "scene": "dining outdoors at night, restaurant setting",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "nighttime",
+      "dominant_colors": "warm, pink, dark",
+      "environment": "bar-nightlife"
+    },
+    {
+      "index": 2,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "partial",
+      "body_visibility": "full body visible but obscured by skis and car interior, not showcasing physique",
+      "scene": "in a car with skis, hobby",
+      "quality": "low quality, overexposed, slightly blurry, poor composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "cool, white",
+      "environment": "road-travel"
+    },
+    {
+      "index": 3,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "full figure visible, casual pose",
+      "scene": "on a rooftop/tower overlooking a city, travel/sightseeing",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "cool, warm",
+      "environment": "urban"
+    },
+    {
+      "index": 4,
+      "subjects": "multiple people",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "not showcasing physique, casual pose",
+      "scene": "mirror selfie in an elevator, social/family moment",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "indoor",
+      "dominant_colors": "warm, red",
+      "environment": "other"
+    },
+    {
+      "index": 5,
+      "subjects": "multiple people",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "not showcasing physique, casual pose",
+      "scene": "at an outdoor music festival/event, social group",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm, neutral",
+      "environment": "party-event"
+    },
+    {
+      "index": 6,
+      "subjects": "multiple people",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "not showcasing physique, casual pose",
+      "scene": "in a bar/nightclub, social group",
+      "quality": "good lighting, sharp, good composition",
+      "lighting_condition": "nighttime",
+      "dominant_colors": "dark, neon accents",
+      "environment": "bar-nightlife"
+    }
+  ]
+}

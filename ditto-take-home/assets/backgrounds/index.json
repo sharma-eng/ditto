@@ -1,0 +1,67 @@
+{
+  "backgrounds": [
+    {
+      "name": "Serene Blue",
+      "file": "Serene_Blue.jpg",
+      "gender": ["male"],
+      "vibe": "Calm, quiet, minimal. Best for reserved or composed aesthetic.",
+      "color_tone": "cool blue"
+    },
+    {
+      "name": "Metallic Luxe",
+      "file": "Metallic_Luxe.jpg",
+      "gender": ["male"],
+      "vibe": "Luxury, high-end social events, upscale lifestyle.",
+      "color_tone": "silver, metallic"
+    },
+    {
+      "name": "Night Owl",
+      "file": "Night_Owl.jpg",
+      "gender": ["male"],
+      "vibe": "Nightlife, bars, after-dark energy, outgoing.",
+      "color_tone": "dark, neon accents"
+    },
+    {
+      "name": "Highway Dusk",
+      "file": "Highway_Dusk.jpg",
+      "gender": ["male"],
+      "vibe": "Road trips, driving, travel. Rarely used — only when road trip content is dominant.",
+      "color_tone": "warm yellow, dusk"
+    },
+    {
+      "name": "Forest Green",
+      "file": "Forest_Green.jpg",
+      "gender": ["male", "female"],
+      "vibe": "Nature, outdoors, parks, greenery. Fresh and natural.",
+      "color_tone": "green, natural"
+    },
+    {
+      "name": "Green Apple Fresh",
+      "file": "Green_Apple_Fresh.jpg",
+      "gender": ["female"],
+      "vibe": "Clean, natural, social-media-friendly. Fresh and youthful aesthetic.",
+      "color_tone": "light green, fresh"
+    },
+    {
+      "name": "Sunset Glow",
+      "file": "Sunset_Glow.jpg",
+      "gender": ["male", "female"],
+      "vibe": "Beach, sunny, body-forward, confident. Versatile general-purpose warm background.",
+      "color_tone": "warm orange, golden"
+    },
+    {
+      "name": "Full Pink",
+      "file": "Full_Pink.jpg",
+      "gender": ["female"],
+      "vibe": "Heavily pink-toned photos/outfits. Rarely used.",
+      "color_tone": "pink"
+    },
+    {
+      "name": "Dark Neon",
+      "file": "Dark_Neon.jpg",
+      "gender": ["male", "female"],
+      "vibe": "Dark environments, flash photography, nighttime mystery. Best for dark-toned photos.",
+      "color_tone": "dark, neon highlights"
+    }
+  ]
+}

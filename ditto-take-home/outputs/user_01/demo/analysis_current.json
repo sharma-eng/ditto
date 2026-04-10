@@ -1,0 +1,110 @@
+{
+  "user": "user_01",
+  "selected_images": [
+    {
+      "index": 4,
+      "role": "body",
+      "position": 1
+    },
+    {
+      "index": 3,
+      "role": "group",
+      "position": 2
+    },
+    {
+      "index": 0,
+      "role": "hero",
+      "position": 3
+    },
+    {
+      "index": 1,
+      "role": "hero",
+      "position": 4
+    }
+  ],
+  "rejected_images": [],
+  "background": "Sunset Glow",
+  "layout": "4-image",
+  "photo_filenames": [
+    "Maddie-1.jpeg",
+    "Maddie-2.jpeg",
+    "Maddie-3.jpeg",
+    "Maddie-4.jpeg",
+    "Maddie-5.jpeg",
+    "Maddie-6.jpeg"
+  ],
+  "image_analysis": [
+    {
+      "index": 0,
+      "subjects": "single person",
+      "framing": "close-up",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "face and upper chest visible",
+      "scene": "casual indoor selfie",
+      "quality": "good",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "warm",
+      "environment": "home"
+    },
+    {
+      "index": 1,
+      "subjects": "single person",
+      "framing": "full-body",
+      "face_clarity": "partial",
+      "body_visibility": "full figure visible, showcasing outfit",
+      "scene": "posing outdoors against a pink wall",
+      "quality": "good",
+      "lighting_condition": "natural daylight",
+      "dominant_colors": "pink",
+      "environment": "urban"
+    },
+    {
+      "index": 2,
+      "subjects": "single person",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper body and waist visible, showcasing outfit",
+      "scene": "mirror selfie in a bathroom",
+      "quality": "good",
+      "lighting_condition": "indoor",
+      "dominant_colors": "cool",
+      "environment": "home"
+    },
+    {
+      "index": 3,
+      "subjects": "multiple people",
+      "framing": "full-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "full figures visible, showcasing outfits",
+      "scene": "group photo on a balcony at night",
+      "quality": "good",
+      "lighting_condition": "nighttime",
+      "dominant_colors": "dark",
+      "environment": "party-event"
+    },
+    {
+      "index": 4,
+      "subjects": "multiple people",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper bodies visible",
+      "scene": "socializing at a bar/club",
+      "quality": "good",
+      "lighting_condition": "nighttime",
+      "dominant_colors": "dark",
+      "environment": "bar-nightlife"
+    },
+    {
+      "index": 5,
+      "subjects": "multiple people",
+      "framing": "half-body",
+      "face_clarity": "clearly visible and unobstructed",
+      "body_visibility": "upper bodies visible",
+      "scene": "socializing at a bar/event",
+      "quality": "good",
+      "lighting_condition": "indoor",
+      "dominant_colors": "dark",
+      "environment": "bar-nightlife"
+    }
+  ]
+}
